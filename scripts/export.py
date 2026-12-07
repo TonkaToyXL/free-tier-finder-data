@@ -30,7 +30,7 @@ tools = [{
     "catch": t.get("catch", ""), "no_card_status": t.get("credit_card_required", ""),
     "official_source_url": official(t.get("facts_source") or t.get("pricing_url")),
     "date_checked": t.get("facts_checked") or t.get("last_verified", ""),
-    "page_url": f"{SITE}/tool/{slug(t['name'])}",
+    "page_url": f"{SITE}/tool/{t.get('slug') or slug(t['name'])}",
     "limits_unpublished": bool(t.get("limits_unpublished")),
     "last_changed": t.get("data_changed") or t.get("facts_checked") or t.get("last_verified", ""),
 } for t in load("tools.json")]

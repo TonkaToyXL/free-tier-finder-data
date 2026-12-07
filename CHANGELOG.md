@@ -2,22 +2,22 @@
 
 Entry-level changes recorded at each recheck. Newest first.
 
-## 2026-10-15
+## 2026-12-06
 
-- Dataset published: 141 tools, 24 promos, 21 retired entries.
+- Dataset published: 431 tools, 133 promos, 22 retired entries.
 
 ### Entry updates
 
 - chatgpt: Oct 14, 2026: Free plan limits re-checked; now lists the 27K context window and limited uploads, image creation, voice, deep research and Codex.
-- claude: Oct 14, 2026: Free plan now lists Claude Design, Slides and Docs; catch updated (no Claude Code, Opus or Research on Free).
-- google-gemini: Oct 14, 2026: Free plan details expanded: Deep Research, Gemini Live, Canvas, Gems, limited Google Flow and 15 GB storage.
-- perplexity: Oct 14, 2026: Free plan facts filled in from the official FAQ: a few advanced searches a day on one default model.
+- claude: Nov 5, 2026: The pricing page now says Free usage is limited every 5 hours and every week, not just per 5-hour window.
+- google-gemini: Nov 7, 2026: Free card now lists Access to our Flash-Lite model; image generation and editing unchanged.
+- perplexity: Oct 17, 2026: Free plan now cited from Perplexity's help center: 3 Pro Searches a day, 1 Research query a month and practically unlimited basic searches.
 - microsoft-copilot: Oct 14, 2026: Source moved to copilot.microsoft.com, which states Copilot is free with a signed-in Microsoft account. The old page only listed Microsoft 365 trials.
 - mistral-le-chat: Oct 14, 2026: Mistral's pricing page now calls the assistant Vibe; free limits and Pro multipliers updated.
-- github-copilot: Oct 14, 2026: Free plan now spelled out: entry-level models, 2,000 completions a month, limited chat and agent usage.
+- github-copilot: Dec 6, 2026: Plans page rechecked (Free: $0, no card, 2,000 completions, limited chat and agent usage). GitHub's Dec 3 changelog adds 17 connectors in public preview on all plans, including Free.
 - adobe-express: Oct 14, 2026: Free plan details updated: free daily AI generations (no monthly credits), 5 GB storage, lifetime caps on AI presentations and videos.
 - leonardo-ai: Oct 14, 2026: Catch corrected: the Free plan shows a 150-token bank, and free images can be used commercially under a non-exclusive licence.
-- quillbot: Oct 14, 2026: Free paraphrase limit is now 100 words (was 125); free plan details filled in.
+- quillbot: Nov 22, 2026: Free paraphrase and humanize limits are now 125 words (were 100).
 - make: Oct 14, 2026: Free plan now counted in credits: 1,000 a month, 2 active scenarios, 15-minute minimum run interval.
 - elevenlabs: Oct 14, 2026: Removed the attribution note (not on the current pricing page); unused free credits do not roll over.
 - hark: Oct 14, 2026: Added. All Hark Pro features are free with no ads; paid plans only raise usage.
@@ -27,24 +27,243 @@ Entry-level changes recorded at each recheck. Newest first.
 - rival-io: Oct 14, 2026: Added. Free Personal Workspace with unlimited DeepSeek 4 Flash and a $1 one-time run balance; pricing page says no credit card.
 - onepin: Oct 14, 2026: Added. Free plan with 1,000 one-time credits (about 15 minutes of validated audio); pricing page says no card.
 - rill-browser: Oct 14, 2026: Added. AI browser, free during beta; AI features run on your own Claude Code or Codex plan.
-- vercel-ai-gateway: Oct 14, 2026: Added promo. Nemotron 3.5 Lightning free on Vercel AI Gateway.
-- opencode: Oct 14, 2026: Added promo. Free models on OpenCode Console for a limited time.
-- google-ai-pro-via-jio: Oct 14, 2026: Added promo. Up to 18 months of Google AI Pro free for Jio users in India.
+- opencode: Nov 7, 2026: Homepage now says open source coding agent; free models still available with no account needed.
 - runway: Oct 15, 2026: Card policy corrected: "no credit card required" appears only in ads/API page data, not on the Free plan card; set back to Not stated.
-- windsurf: Oct 14, 2026: windsurf.com/pricing now redirects to devin.ai/pricing; source updated. Free plan unchanged (light agent quota, unlimited Tab).
+- windsurf: Oct 17, 2026: Free plan uses a light agent quota with daily and weekly allowances (credits were replaced by quotas in March 2026); the pricing page now lists the editor as Devin Desktop.
 - hotjar: Oct 14, 2026: Hotjar pricing now lives on contentsquare.com/pricing; source updated. Free plan unchanged (200k sessions, 1 project, 1 month data).
 - roomote: Oct 14, 2026: Pricing now on roomote.dev; source updated. Self-hosted stays free under 10 users.
-- playground: Oct 14, 2026: Pricing moved to playgroundai.com/design/pricing; source updated. Free plan unchanged.
+- playground: Nov 9, 2026: Free plan now shows up to 5 images every 3 hours (was 10) and 6 monthly credits (was 3 monthly generations), plus 2 downloads a day.
 - fireflies-ai: Oct 14, 2026: Added. Free plan confirmed on fireflies.ai/pricing: unlimited transcription, limited AI summaries, 400 mins storage/team. Affiliate link added.
 - airtable: Oct 15, 2026: Free plan details filled in: 500 AI credits per editor/month, up to 5 editors, 1 GB attachments and 100 automation runs (still 1,000 records per base).
 - asana: Oct 15, 2026: Personal free plan is for 2 users (was listed as 10); unlimited tasks and projects with list, board and calendar views confirmed.
 - assemblyai: Oct 15, 2026: Free tier now stated as up to 185 hours of pre-recorded and 333 hours of streaming transcription (no credit card); the old $50 credit grant is no longer on the pricing page.
-- canva: Oct 15, 2026: Free plan details filled in from canva.com/pricing: 1.6M+ templates, 5 GB storage and up to 20 Standard or Premium AI uses.
+- canva: Dec 6, 2026: The Free plan now lists a limited AI allowance with no access to Affinity’s Premium AI tools, instead of limited Standard and Premium AI.
 - mistral-studio: Oct 15, 2026: Renamed from Mistral La Plateforme to Mistral Studio to match mistral.ai/pricing; Free plan includes Studio access (API limits not published).
 - speechmatics: Oct 15, 2026: Added. $100 in free speech-to-text credits on signup; no card required.
-- modal: Oct 15, 2026: Added. Starter plan: $0 + compute with $30 in free credits every month.
+- modal: Oct 19, 2026: Network egress is billed past the plan allowance from October 1, 2026: Starter includes 1 TiB, then $0.04 per GiB.
 - gladia: Oct 15, 2026: Added. 50€ in free speech-to-text API credits for new accounts.
 - voyage-ai: Oct 15, 2026: Added. First 200M tokens free per account on current Voyage embedding and rerank models.
 - poolside: Oct 15, 2026: Added. Free developer API key for the Laguna coding models via Poolside Platform.
 - sarashina: Oct 15, 2026: Added. Free beta (launched Oct 13) with API access to six Sarashina3 models and web chat.
 - twelvelabs: Oct 15, 2026: Added. Free plan with 3 GB storage and a basic monthly workload allowance.
+- v0: Oct 16, 2026: Free plan credit is now $5 one-time for new users (was listed as monthly credits); 7 messages a day.
+- hugging-face: Oct 16, 2026: Free accounts no longer get included Inference Providers credits (docs list Free users as None); Spaces on free CPU Basic and ZeroGPU unchanged.
+- coreweave-forge: Oct 16, 2026: Added. Free Forge plan ($0/mo) for personal AI development: tracing, evals and experiment tracking.
+- respan: Oct 16, 2026: Added. Free LLM observability plan with 100k logs and 1k scores; pricing page says no credit card.
+- regiego: Nov 22, 2026: Free plan now starts each person with 1,000 one-time credits (was 250); the built-in CRM is free on every plan.
+- fyxer-ai: Oct 16, 2026: Added. Free plan with briefings, a follow-up list and audio meeting notes on 400 credits a month.
+- openrouter: Oct 17, 2026: Free plan is capped at 50 requests a day (now listed in the pricing table).
+- zapier: Oct 25, 2026: The 15-minute polling claim was removed because Zapier's pricing page no longer states it. Free is still 100 tasks a month with two-step Zaps.
+- ideogram: Oct 25, 2026: Ideogram's plan docs now state the free amount: 30 credits a week for Google, Apple or Microsoft sign-ins. Email-and-password accounts get none.
+- replit: Oct 17, 2026: Added. Daily Agent credits (up to a monthly cap), monthly credits for cloud usage, Lite builds and one free published app.
+- gamma: Oct 17, 2026: Added. 400 AI credits at signup, up to 10 slides per prompt, and export to PDF, PPTX, PNG and Google Slides.
+- clickup: Oct 17, 2026: Added. Unlimited tasks and free-plan members, collaborative docs, Kanban boards and sprint management, with 60 MB of storage.
+- substack: Oct 17, 2026: Added. Free publishing to any number of subscribers.
+- posthog: Oct 17, 2026: Added. Each month: 1M analytics events, 5K session recordings, 1M feature-flag requests and 100K error-tracking exceptions.
+- mailerlite: Oct 21, 2026: Free plan limits now include 3 active automations, 1 website and 1 landing page, from the pricing page.
+- render: Oct 17, 2026: Added. 750 free instance hours a month for web services, plus a free Postgres database with 1 GB of storage.
+- cloudflare-pages: Oct 17, 2026: Added. Site hosting with 500 builds a month, up to 20,000 files per site and 25 MiB per file.
+- buttondown: Oct 17, 2026: Added. Free for the first 100 subscribers, with a rich-text or Markdown editor and sending from a custom domain.
+- grok: Dec 6, 2026: x.ai/pricing now redirects to grok.com/pricing: Free lists limited Chat requests and limited Grok Build agent requests; Video generation and Grok API access are not on Free.
+- google-flow: Oct 17, 2026: Added. 50 Google Flow credits a day without a subscription, for video and image generation and the Google Flow Agent.
+- adobe-firefly: Oct 17, 2026: Added. Free daily generations across image, video and audio, including models like Nano Banana and Luma Ray3.14.
+- manus: Oct 26, 2026: Manus's pricing page now shows only paid plans; the Free plan (300 daily credits, 1 concurrent task, 2 scheduled automations) is still described in its help center. The Chat mode and Manus 2.0 Lite details were removed because no official page states them now.
+- recraft: Oct 17, 2026: Added. 3 generations per style a day, 3 image uploads a day, up to 2 images per generation, basic editing tools and custom styles.
+- opus-clip: Oct 17, 2026: Added. 60 credits a month for AI-made clips up to 1080p, with auto reframe and AI captions.
+- davinci-resolve: Oct 17, 2026: Added. The free version of DaVinci Resolve for editing, color, visual effects and audio, with multi-user collaboration and HDR grading.
+- jules: Oct 17, 2026: Added. 15 coding tasks per rolling 24 hours, up to 3 at once, on Gemini 2.5 Pro.
+- kiro: Oct 17, 2026: Added. A perpetual free tier with 50 credits a month and access to open-weight models and Claude Sonnet 4.5.
+- zed: Oct 17, 2026: Added. The Zed code editor, free forever, with unlimited AI use through your own API keys or external agents like Claude Agent and Codex CLI.
+- jetbrains-ai-free: Oct 17, 2026: Added. The AI Free tier with 3 AI credits every 30 days in most JetBrains IDEs from version 2025.1.
+- fathom: Oct 17, 2026: Added. Unlimited meeting recordings and transcriptions, a bot-free (beta) or bot capture option, instant AI call summaries, and clips and search across calls.
+- granola: Oct 17, 2026: Added. AI meeting notes, AI chat within and across meetings, shared folders, custom note templates and multi-language support.
+- excalidraw: Oct 17, 2026: Added. The full editor with 1 infinite scene, unlimited collaborators, 10 generative AI requests a day and PNG/SVG export.
+- penpot: Oct 17, 2026: Added. The full Penpot design and prototyping tool on the hosted Professional plan, or self-hosted.
+- oracle-cloud-always-free: Oct 17, 2026: Added. Always Free Arm compute equal to 2 OCPUs and 12 GB of memory, AMD micro VMs, an Autonomous AI Database, 200 GB of block storage and 10 TB a month of outbound data.
+- railway: Oct 17, 2026: Added. A 30-day trial with $5 in credits, then $1 a month of free usage for small apps, up to 1 vCPU and 0.5 GB RAM per service.
+- cloudflare-r2: Oct 17, 2026: Added. 10 GB-month of storage, 1 million Class A (write) and 10 million Class B (read) operations a month, with no egress fees.
+- cloudflare-d1: Oct 17, 2026: Added. 5 million rows read and 100,000 rows written a day, with 5 GB of total storage, on the Workers Free plan.
+- convex: Oct 17, 2026: Added. 1M function calls, 0.5 GB of database storage and 1 GB of file storage included, with auth, crons, text and vector search.
+- appwrite: Oct 17, 2026: Added. 1 database, 1 bucket and 2 functions per project, with 5 GB bandwidth, 2 GB storage, 750K executions and 75K monthly active users shared across up to 2 projects.
+- activepieces: Oct 17, 2026: Added. 1,000 credits a month, unlimited flows, up to 5 users, plus agents, tables, MCPs and API access.
+- ko-fi: Oct 17, 2026: Added. Accept simple tips with no Ko-fi service fee; memberships, shop sales and commissions use the $0 Contributor option with a 5% fee.
+- payhip: Oct 17, 2026: Added. All features, unlimited products and unlimited revenue for digital downloads, courses, coaching and memberships.
+- brave-search-api: Oct 17, 2026: Added. $5 in free credits every month, applied automatically, for web search and LLM-context endpoints.
+- microsoft-designer: Oct 17, 2026: Re-sourced to Microsoft's Designer product page, which lists Designer Free with monthly credits (designer.microsoft.com no longer states the plan).
+- lm-studio: Oct 17, 2026: Re-sourced to lmstudio.ai/pricing: Free $0 plan for local LLMs with the Bionic agent and limited web search.
+- google-antigravity: Dec 6, 2026: The free plan now includes only Gemini 4 Hydrogen, with a quota refreshed weekly and unlimited Tab completions. Claude and GPT-OSS models are no longer on the free plan.
+- nvidia-nim: Oct 19, 2026: Some free model endpoints are being retired; NVIDIA posts each retirement date on the model's page.
+- beehiiv: Oct 19, 2026: beehiiv's free plan is now called Free (was Launch); still up to 2,500 subscribers.
+- suno: Oct 19, 2026: Free accounts get up to 7 lifetime trial downloads for personal, non-commercial use (the listing said no downloads).
+- gemini-notebook: Oct 19, 2026: Added. Up to 100 notebooks with 50 sources each and access to Google's Gemini models; usage refreshes every 5 hours until you reach a weekly limit.
+- carrd: Nov 5, 2026: Carrd now says no signup is required to start building; up to 3 free sites per account is unchanged.
+- google-forms: Oct 19, 2026: Added. Create forms and surveys and analyze responses in real time, with 15 GB of storage per user on the Personal (Free) plan.
+- poe: Oct 19, 2026: Added. Points every day for chatting with bots and models on Poe; points reset every 24 hours.
+- magnific: Oct 19, 2026: Added. Up to 20 AI image generations a day with Magnific's in-house model and 10 free stock downloads a day.
+- genspark: Oct 19, 2026: Added. 100 credits a day for Genspark's AI agents, 1 GB of AI Drive storage and Speakly voice input (4,000 words a week).
+- udio: Oct 19, 2026: Added. 10 daily credits plus a monthly limit of 100 credits for making AI songs.
+- openai-codex: Oct 19, 2026: Added. OpenAI's Codex coding agent on the ChatGPT Free plan for quick coding tasks, using GPT-6 Luna at Standard speed in the desktop app.
+- prisma-postgres: Oct 19, 2026: Added. Prisma Postgres with 200k operations a month, 2 GB of storage and 50 databases, plus Prisma Compute with 1M requests and 10 GB outbound bandwidth a month.
+- loops: Oct 19, 2026: Added. Email marketing and transactional sending for up to 1,000 subscribed contacts, with 4,000 total sends per rolling 30 days and every feature included.
+- northflank: Oct 26, 2026: The free Sandbox is now described as 2 services, 2 jobs and 1 database with up to $20 a month of resources, always on, plus one bring-your-own-cloud cluster; the pricing page now says no card is needed.
+- leapcell: Oct 19, 2026: Added. Deploy up to 20 projects (Next.js, Python, Go, Rust and more) with up to 3 vCPUs and 4 GB RAM each and 100,000 serverless invocations a month.
+- frontegg: Oct 19, 2026: Added. Hosted login and user management for up to 7,500 monthly active users, with 5 SSO/SCIM enterprise connections, unlimited organizations and a custom domain.
+- cloudflare-ai-search: Oct 19, 2026: Added. Each month: 5 million ingestion tokens, 10 GB-month of storage, 1,000 semantic queries and 1,000 full-text queries for retrieval (RAG) search.
+- viktor: Oct 19, 2026: Added. Up to $100 in free credits for Viktor, an AI coworker that works inside Slack and Microsoft Teams across 9,800+ tools.
+- pipedream: Oct 20, 2026: Added. Free plan to build and test integrations and agents with 3,000+ connectors and unlimited team members; no credit card required.
+- jira: Nov 22, 2026: Free plan details filled in: 150 automation steps a month, up to 100 emails a day and AI-driven reports; Rovo Search, Chat and Agents start on Standard.
+- retool: Oct 20, 2026: Added. Free plan for up to 5 users with 250 pooled AI credits a month on Retool cloud.
+- systeme-io: Oct 24, 2026: Catch corrected to the pricing page, which lists no sales cap: the free plan stops at 2,000 contacts and 3 sales funnels, with 1 automation rule and 1 email campaign.
+- rytr: Dec 6, 2026: Free plan now lists 1 connected source, 25 active relationships, 25 Engage actions a month and 3 person research runs; the old 10,000-character writing allowance is no longer shown.
+- synthesia: Nov 7, 2026: Basic still $0 with 500 credits/month and 10 minutes of video/month; verified_terms refreshed.
+- fliki: Oct 20, 2026: Added. Free forever AI video plan with 3 credits a month and 720p exports.
+- monday-com: Oct 20, 2026: Added. Free forever work management plan for up to 2 seats.
+- hubspot-crm: Dec 6, 2026: Paid Starter now shows $20 a month per seat, with $10 for new customers for a limited time (was listed from $15). The free CRM now lists up to 2 users and 1,000 contacts.
+- metricool: Oct 20, 2026: Added. Free social media plan for 1 brand with 20 scheduled posts a month.
+- sender: Oct 20, 2026: Added. Free Forever email marketing plan for 2,500 subscribers.
+- omnisend: Oct 20, 2026: Added. Free email and SMS marketing plan with 500 emails a month.
+- mailchimp: Oct 21, 2026: Free plan corrected to the official plan comparison: 250 contacts and 500 sends a month (max 250 a day), 1 seat and 1 audience; automation flows, scheduling and branding removal not included.
+- kit-convertkit: Oct 21, 2026: Catch added from the pricing page: visual automations, email sequences and branding removal are paid (Creator) features.
+- openhands: Oct 30, 2026: Teams is now listed at $500/month for up to 10 users with a 30-day trial (was $499). Agent Canvas is still free and self-hosted.
+- langsmith: Oct 22, 2026: Added. Tracing, evaluation and prompt tools for LLM apps and agents, with up to 5k base traces a month for one user.
+- helicone: Oct 22, 2026: Added. LLM request logging, monitoring, sessions and a prompt playground for up to 10,000 requests a month.
+- pydantic-logfire: Oct 22, 2026: Added. Observability for apps and AI agents: 10 million logs, spans or metrics a month across 3 projects, kept 30 days.
+- braintrust: Oct 22, 2026: Added. AI evals, tracing and playgrounds with unlimited users and projects, $10 in model credits, 1 GB processed data and 10k scores.
+- deno-deploy: Oct 22, 2026: Added. Serverless hosting for JavaScript and TypeScript apps with 1M requests and 20 GiB of egress a month and 5 custom domains.
+- nhost: Oct 22, 2026: Added. One backend project with a 1 GB Postgres database, 1 GB storage, 5 GB egress, auth, functions and realtime APIs.
+- mailjet: Oct 22, 2026: Added. Email API, SMTP relay and campaigns with 6,000 emails a month (200 a day) and 1,000 contacts.
+- emailoctopus: Oct 22, 2026: Added. Email marketing for 2,500 subscribers and 10,000 emails a month, no card needed.
+- mailtrap: Oct 22, 2026: Added. Transactional email API and SMTP with 4,000 emails a month (150 a day), no card needed.
+- aiven: Oct 22, 2026: Added. Managed PostgreSQL with 1 CPU, 1 GB RAM and 1 GB storage, with no time limit.
+- tinybird: Oct 22, 2026: Added. Real-time analytics APIs on ClickHouse with 10 GB storage and 1k requests a day, no card needed.
+- mem0: Oct 31, 2026: Free plan updated: 50,000 adds and 10,000 retrievals a month with your own LLM key (10,000 and 1,000 in the first 30 days, with model calls on Mem0), unlimited end users, usage past limits billed up to a cap you set.
+- softr: Oct 22, 2026: Added. No-code apps, databases and workflows with 3 builders, 5 app users and 5K records.
+- spline: Oct 22, 2026: Added. Browser 3D design with limited personal files and watermarked web exports.
+- mailgun: Oct 22, 2026: Added. Transactional email API and SMTP relay with 100 emails a day, tracking, webhooks and 1 custom sending domain.
+- auth0: Oct 22, 2026: Added. Authentication with passwordless, social logins and passkeys for up to 25,000 monthly active users.
+- algolia: Oct 22, 2026: Added. Hosted search and recommendations API with 10K search requests a month and 50K records.
+- redis-cloud: Oct 22, 2026: Added. A managed Redis database of up to 30 MB on AWS, Azure or Google Cloud.
+- bitbucket: Oct 31, 2026: Free plan re-checked: still free forever for up to 5 users with 50 build minutes a month; storage is now listed as a 1 GB total workspace limit.
+- glide: Oct 22, 2026: Added. AI app builder for internal business apps from a spreadsheet, prompt or file, with 10 projects and 2 team members.
+- cloudinary: Oct 22, 2026: Added. Image and video APIs with upload, transformations, video streaming and CDN delivery on 25 monthly credits.
+- n8n: Oct 23, 2026: Free trial details re-checked; the pricing page now lists 800 Assistant credits and 1,000 executions for the n8n Cloud trial and gives a trial length only for the Business plan (14 days).
+- qdrant-cloud: Oct 23, 2026: Added. A managed single-node vector database cluster (0.5 vCPU, 1 GB RAM, 4 GB disk) with free cloud inference on selected models.
+- weaviate-cloud: Oct 23, 2026: Added. A managed vector and AI database cluster with 100,000 objects, 1 GB memory and 10 GB disk, plus 2,000 embedding requests a day.
+- uptimerobot: Oct 23, 2026: Added. 50 website, API, keyword, port, ping, DNS and SSL monitors checked every 5 minutes, with basic status pages.
+- checkly: Oct 23, 2026: Added. Uptime and synthetic monitoring with 10 uptime monitors, 10,000 API check runs and 1,000 Playwright browser check runs a month, plus email, Slack and webhook alerts.
+- axiom: Oct 23, 2026: Added. Logs, events and traces with 500 GB a month of data loading, 10 GB-hours of query compute, 25 GB storage, full APL queries and all integrations.
+- umami-cloud: Oct 23, 2026: Added. Hosted, cookie-free web analytics for 1 website with up to 100K events a month and 6 months of data.
+- grafana-cloud: Oct 22, 2026: Added. Hosted metrics, logs, traces and dashboards with 10k metric series, 50 GB of logs and 50 GB of traces a month.
+- better-stack: Oct 22, 2026: Added. Uptime monitoring, status page, error tracking and logs with 10 monitors and 100,000 exceptions a month.
+- amplitude: Oct 22, 2026: Added. Product analytics, session replay and feature flags for 2M events a month with unlimited seats.
+- formspree: Oct 22, 2026: Added. Form backend for static sites: point a form at Formspree and get 50 submissions a month by email.
+- fillout: Oct 22, 2026: Added. Form builder with unlimited forms and seats, payments, conditional logic and 1,000 responses a month.
+- sanity: Oct 22, 2026: Added. Headless CMS with a hosted content database, live preview and up to 20 seats.
+- storyblok: Oct 31, 2026: Starter is still free (1 space, 1 seat, 100k API requests, 100 GB traffic) and now includes 25k AI credits; the pricing page calls it a limited plan for testing and personal projects and no longer says no card is needed.
+- pixverse: Oct 24, 2026: Added. The $0 Basic plan gives 60 initial credits and 30 daily credits for making AI videos up to 540P.
+- github-codespaces: Oct 24, 2026: Added. GitHub Free personal accounts get 120 hrs of Codespaces compute time and 15 GB-month of storage every month.
+- deepseek: Oct 24, 2026: Added. Free chat with leading AI models in the official DeepSeek app, powered by DeepSeek's latest flagship model.
+- jotform: Oct 24, 2026: Starter limits now come from the pricing page: 5 forms, 100 submissions a month and 500 stored submissions.
+- ovhcloud-ai-endpoints: Oct 25, 2026: Added. Call hosted open models with no account or key, at 2 requests per minute per model.
+- safeguard: Oct 25, 2026: Added. Free supply-chain security plan with 5 fix PRs a month and unlimited MCP tool calls, no card.
+- junie-lite: Dec 6, 2026: The docs now say Junie Lite runs on OpenAI GPT-6 Luna (it was Qwen 3.6 27B). The page still gives December 31, 2026 as the end of the offer.
+- contentstack: Oct 25, 2026: Added. Free-forever headless CMS with Launch hosting, 100K API calls a month and 1,000 entries, no card.
+- gamemaker: Oct 25, 2026: Added. Free non-commercial game engine; games on the GMRT runtime can be sold for free from January 1, 2027.
+- base44: Oct 25, 2026: Added. Free AI app builder with 25 message credits a month for up to 5 apps, with database and login included.
+- val-town: Oct 25, 2026: Added. Free plan runs small cloud scripts and cron jobs, with 100,000 runs a day.
+- pythonanywhere: Oct 25, 2026: Added. Free Beginner account with Python in your browser and one web app at your-username.pythonanywhere.com.
+- expo: Oct 25, 2026: Added. Free plan with up to 15 Android and 15 iOS cloud builds a month and updates to 1,000 monthly users.
+- deepnote: Oct 25, 2026: Added. Free-forever Python and SQL notebooks with 5 projects and unlimited Basic machines.
+- stackblitz: Oct 25, 2026: Added. Free Personal plan with a browser-based IDE and unlimited public projects.
+- codepen: Oct 25, 2026: Added. Free account with unlimited public Pens for HTML, CSS and JavaScript.
+- pitch: Dec 6, 2026: Free plan now includes 500 AI credits that don't renew (was 100).
+- presentations-ai: Nov 4, 2026: Pricing page no longer says no card is needed; card policy now shown as not stated. Starter still lists 200 credits and up to 20 slides.
+- visme: Nov 4, 2026: Free plan now lists unlimited drafts with no public sharing or downloads, up to 5 collaborators, 500 MB storage and 10 AI credits a month.
+- zoho-campaigns: Oct 25, 2026: Added. Forever-free email marketing for up to 2,000 contacts and 6,000 emails a month.
+- benchmark-email: Nov 3, 2026: The Free plan now allows up to 1,000 email sends a month (was 2,500); 500 contacts, 1 user and 150 AI credits a month are unchanged.
+- wordtune: Oct 25, 2026: Added. Free Basic plan with unlimited spelling and grammar checks and 10 AI rewrites a day.
+- infinityfree: Oct 25, 2026: Added. Free PHP and MySQL hosting with 5 GB of disk space, unlimited bandwidth and no ads.
+- neocities: Oct 25, 2026: Added. Free static website hosting with 1 GB of storage and 200 GB of bandwidth.
+- sevalla: Oct 25, 2026: Added. Free static site hosting from Kinsta for up to 100 sites deployed from Git.
+- semrush: Oct 25, 2026: Added. Free account with 10 SEO reports a day and 1 demo project, no card needed.
+- lumen5: Oct 25, 2026: Added. Free plan for 5 short videos a month, up to 2 minutes each, no card needed.
+- notion: Oct 27, 2026: Free plan limits spelled out from the pricing table: file uploads up to 5 MB and 7 days of page history.
+- backblaze-b2: Oct 27, 2026: Added. S3-compatible object storage with the first 10 GB always free, free Class A, B and C API calls, and free egress up to 3x your stored data.
+- inngest: Oct 27, 2026: Added. Durable workflows and background jobs with 50,000 executions and 500,000 events a month, no card needed.
+- trigger-dev: Oct 27, 2026: Added. Background jobs and AI agent tasks with $5 of free compute credits a month and 20 concurrent runs, no card needed.
+- browserbase: Oct 27, 2026: Added. Cloud browsers for AI agents: 3 concurrent browsers, 1 browser hour, 1,000 Search and 1,000 Fetch calls and $5 of model tokens.
+- zilliz-cloud: Oct 27, 2026: Added. A free managed Milvus vector database cluster with 5 GB of storage, 2.5M vCUs a month and up to 5 collections.
+- opik: Dec 6, 2026: Free Cloud card now also lists a trial of the Ollie coding harness.
+- e2b: Dec 6, 2026: Hobby now lists 10 concurrent sandboxes (was 20) and up to 8 vCPUs and 8 GiB RAM each. Some accounts are asked for a one-time $5 card payment to verify.
+- llamaparse: Nov 9, 2026: The $0 plan is now called Pay-as-you-go: 10K free credits, $1.5 per 1k credits, 5 concurrent parse jobs; the Starter and index limits are no longer listed.
+- mintlify: Oct 27, 2026: Added. Free Starter plan for hosted developer docs: 5 editor seats, custom domain, web editor and MCP server.
+- uploadthing: Oct 27, 2026: Added. File uploads for web apps with 2 GB of free storage and unlimited uploads and downloads.
+- arize-ax: Oct 27, 2026: Added. LLM and agent tracing and evals with 25k spans and 1 GB a month, 15-day retention, no card.
+- composio: Dec 6, 2026: Free plan now lists up to 3 members, 10,000 tool calls a month and 2,000+ apps, with $2 in credits one time (was 100,000 tool calls and 50,000 triggers).
+- steel: Oct 27, 2026: Added. Cloud browsers for AI agents with $30 of one-time credits and 10 concurrent sessions, no card.
+- apify: Oct 27, 2026: Added. Web scraping and automation Actors with $5 of free platform usage every month, no card.
+- serper: Oct 27, 2026: Added. Google Search results API for AI agents with 2,500 free queries to try, no card.
+- kling-ai: Oct 28, 2026: Added. AI video generator with a $0 Basic plan and monthly free credits on login (amount not published).
+- ifttt: Oct 28, 2026: Free plan now runs on credits: 1,000 credits a month with unlimited Applets (it used to be capped at 2 Applets), and Applets run every hour.
+- lightning-ai: Nov 10, 2026: Free plan now lists up to 30 credits to start, 1 free Studio with 4-hour restarts and 50 GB of persistent storage (was 200 GB); the pricing page says no credit card is needed.
+- tigris: Oct 28, 2026: Added. S3-compatible object storage with 5 GB free every month and zero egress fees, no card.
+- mux: Oct 28, 2026: Added. Video streaming APIs with 100K free delivery minutes a month and up to 10 stored videos, no card.
+- ably: Nov 11, 2026: Free is now priced by monthly active users: up to 500 MAUs with 1 month of message retention (the earlier 6M messages and 200 connections figures are no longer on the pricing page).
+- pusher-channels: Oct 28, 2026: Added. Realtime WebSocket channels with 200k free messages a day and 100 concurrent connections.
+- hyperbrowser: Oct 28, 2026: Added. Cloud browsers and web data for AI agents with 5,000 free credits and 1 concurrent session.
+- infisical: Oct 28, 2026: Added. Open-source secrets manager with a free-forever plan: 5 identities and unlimited projects.
+- healthchecks-io: Oct 28, 2026: Added. Cron job monitoring with a $0 Hobbyist plan for 20 jobs.
+- novu: Nov 11, 2026: Free plan now lists up to 5 workflows (it said 20); 10,000 workflow runs a month is unchanged.
+- knock: Oct 28, 2026: Added. Cross-channel notifications with up to 10,000 free messages a month, no card.
+- hookdeck: Oct 28, 2026: Added. Webhook gateway with 10,000 free events a month and 3-day retention, no card.
+- linktree: Oct 30, 2026: Linktree's pricing page no longer calls the Free plan 'free with restrictions'; Free still lists unlimited basic links and email and phone sign-ups, and removing Linktree branding starts on Pro.
+- ollama: Oct 30, 2026: Ollama's pricing page no longer mentions free starter cloud usage. Running models locally is still free and unlimited; cloud models are now pay per token on the $0 Pay as you go plan.
+- mega: Oct 30, 2026: The pricing page now states the free plan's 20 GB of storage; transfer is still limited with no amount given.
+- doppler: Oct 30, 2026: Added. Secrets manager whose Developer plan is free for up to 3 users, with 5 config syncs and 3 days of activity logs.
+- hygraph: Oct 30, 2026: Added. Headless CMS with a free-forever Hobby plan: 3 seats, 1,000 entries and 500,000 API calls.
+- contentful: Oct 30, 2026: Added. Headless CMS with a $0 Free plan: 10 users, 100K API calls and 50 GB of CDN bandwidth a month.
+- rollbar: Oct 30, 2026: Added. Error monitoring free for 5,000 occurrences and 1,000 session replays a month, unlimited users.
+- honeybadger: Oct 30, 2026: Added. Free-forever Developer plan: 5,000 errors a month, 50 MB/day of logs, 1 uptime monitor and 1 status page.
+- whimsical: Oct 30, 2026: Added. Boards and docs with a Free plan of 50 board objects and 50 doc blocks a month.
+- lucidchart: Oct 30, 2026: Added. Diagramming with 3 free editable documents of up to 75 shapes each, no credit card.
+- cronitor: Oct 30, 2026: Added. Free-forever Hacker plan with 5 monitors for cron jobs, heartbeats, websites and APIs.
+- warp: Nov 1, 2026: Warp's Free plan no longer includes monthly AI usage; AI runs on purchased credits (20% above paid-plan rates) or your own inference. Terminal and Agent CLI stay free.
+- clockify: Nov 3, 2026: Added. Time tracker with a free plan for up to 5 users: unlimited tracking, timesheets and reports.
+- prismic: Nov 3, 2026: Added. Headless CMS with a $0 Free plan: 1 user, 4 million API calls and 100 GB of CDN bandwidth a month.
+- datocms: Nov 3, 2026: Added. Headless CMS free forever with 2 editors, 300 records and 100k API calls a month, no credit card.
+- surge: Nov 3, 2026: Added. Static site publishing from the command line, free with unlimited projects and custom domains.
+- hoppscotch: Nov 3, 2026: Added. Open-source API client, free forever for REST, GraphQL and realtime API testing.
+- obs-studio: Nov 3, 2026: Added. Free, open-source recording and live streaming for Windows, macOS and Linux.
+- streamlabs: Nov 3, 2026: Added. Free plan to go live with overlays, widgets, Cloudbot, Dual Output and 1GB cloud storage.
+- dyno: Nov 3, 2026: Added. Free Discord bot with starboard, tickets, automod and 25 custom commands.
+- basecamp: Nov 5, 2026: Pricing page redesigned; the Free plan now lists 1 project for personal use, 1 GB of storage and 3 users max.
+- cal-com: Nov 5, 2026: Free plan now described as free forever with no usage limits: 1 user, unlimited links and calendars.
+- flutterflow: Nov 6, 2026: Pricing now covers FlutterFlow and FlutterFlow Studio together. Free is $0 with 2 Studio projects and a free AI allowance; Lite credits are retired.
+- formbricks: Nov 6, 2026: Pricing page no longer lists a hosted Hobby cloud plan (1 workspace, 250 responses/month). The free offering is now the self-hosted Community Edition, free forever under AGPLv3.
+- nuclino: Nov 6, 2026: Free plan still 50 items, 3 canvases and 2 GB; the pricing page no longer prints $0 (or a Starter dollar amount) next to the plans.
+- tl-dv: Nov 6, 2026: Duplicate listing removed. Free plan re-checked on tldv.io/pricing: $0, no card, unlimited recordings and transcription in 100+ languages, 10 AI-note meetings and 10 Ask AI queries.
+- appsmith: Nov 6, 2026: Added. Low-code internal tools: Free $0 cloud plan with up to 5 users, 5 workspaces and Git for 3 repos.
+- tooljet: Nov 6, 2026: Added. Internal-app builder: Free Cloud at $0 per builder/month, 2 builders, 50 end users, 10 apps and 100 AI credits.
+- anytype: Nov 6, 2026: Added. Local-first workspace: Free plan with 100 MB remote storage, 10 shared channels and unlimited private channels.
+- affine: Nov 6, 2026: Added. Docs and whiteboard workspace: Free local workspaces plus 10 GB of AFFiNE Cloud storage and 3 members per workspace.
+- tuta: Nov 6, 2026: Added. Encrypted email: Free plan with 1 GB storage, 1 calendar and 3 labels.
+- hashnode: Nov 6, 2026: Added. Developer blog: Hosted blog Free with unlimited posts on a hashnode.dev address.
+- zulip: Nov 6, 2026: Added. Team chat: Cloud Free with 10,000 messages of search history and 5 GB of file storage.
+- gallerydock: Nov 8, 2026: Added. Client galleries: Free forever at 0 EUR/month, 3 galleries, 1 GB storage, photos and videos (50 MB/image, 750 MB/video); 15% shop fee per sale is separate from the gallery plan. Official homepage gallerydock.com, checked 2026-11-08.
+- courier: Dec 6, 2026: Dropped the 7-day log retention claim, which the pricing page no longer shows for the Developer plan.
+- svix: Nov 10, 2026: Added. Free hosted webhooks with up to 50k messages a month and an embeddable UI, no card.
+- onesignal: Nov 10, 2026: Added. Free plan across push, email, in-app and SMS with basic automation and 10,000 email sends a month.
+- livekit-cloud: Nov 10, 2026: Added. Free Build plan with 1,000 agent session minutes a month, 5 concurrent sessions and $2.50 in inference credits, no card.
+- daily: Nov 10, 2026: Added. Video SDK with 10,000 free call minutes every month.
+- letta: Nov 13, 2026: Free plan no longer lists limited Letta Auto usage; it is now 3 stateful agents, 5 MiB per memory repository, and bring your own API keys or coding plan.
+- logto: Nov 13, 2026: Added. Free plan with up to 50,000 monthly active users and 50K tokens, no card.
+- flagsmith: Nov 13, 2026: Added. Free plan with 50,000 requests a month, unlimited flags and environments, 1 team member.
+- supertokens: Nov 13, 2026: Added. Cloud auth is free under 5K monthly active users; self-hosting is free with no MAU limit.
+- statsig: Nov 13, 2026: Added. Developer plan free with 2M events a month, unlimited flag checks and unlimited seats, no card.
+- growthbook: Nov 13, 2026: Added. Cloud Starter free for up to 3 users with unlimited feature flags, experiments and traffic, no card.
+- consensus: Dec 6, 2026: Free plan now says limited usage, with no published counts; the 10 Pro messages and 3 Deep reviews a month are no longer listed.
+- zep: Dec 6, 2026: Free plan details now list 2 projects, 1 Context MCP Server seat and 5 custom entity and edge types, with lower-priority Episode processing and no credit rollover.
+- framer: Dec 6, 2026: Free plan now lists 5 GB bandwidth (was 1 GB), 1 automation, 10 CMS collections, 1,000 pages and 5 MB uploads. A custom domain still needs a paid plan.
+- researchrabbit: Dec 6, 2026: Free card now says 320+ million articles (was 310+), sharing collections, multiple seeds and Zotero imports; the 50-seed cap and 'unlimited library' are no longer stated.
+- wistia: Dec 6, 2026: Dropped the 200 GB bandwidth figure, which the pricing page no longer states.
+- cursor: Dec 6, 2026: Cursor is now Grok Build (renamed Nov 30, 2026). cursor.com/pricing redirects to grok.com/pricing, where Free lists limited Chat requests and limited Grok Build agent requests.
